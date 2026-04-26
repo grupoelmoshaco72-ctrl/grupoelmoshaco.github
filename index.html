@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corporación El Moshaco | Distribución de alimentos en el Perú</title>
+    <meta name="description" content="Corporación El Moshaco distribuye arroz, conservas, pastas, aceites y productos para el hogar en Pucallpa, Tarapoto, Tingo María y Huánuco." />
+    <meta property="og:title" content="Corporación El Moshaco" />
+    <meta property="og:description" content="Alimentos de consumo diario para bodegas, mercados y familias peruanas." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Corporación El Moshaco">
+        <div class="brand-logo">
+          <img
+            src="./LOGO CORORACION EL MOSHACO.png"
+            alt="Logo El Moshaco"
+            width="44" height="44"
+          />
+        </div>
+        <span>El Moshaco</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Principal">
+        <a href="#productos">Productos</a>
+        <a href="#calidad">Nosotros</a>
+        <a href="#locales">Sedes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="header-cta" href="#locales">
+        <span>Ver sedes</span>
+        <i aria-hidden="true"></i>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false" data-menu-button>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" data-menu aria-hidden="true" inert>
+      <nav>
+        <a href="#productos">Productos</a>
+        <a href="#calidad">Nosotros</a>
+        <a href="#locales">Sedes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <main id="inicio">
+
+      <!-- === HERO === -->
+      <section class="hero">
+        <div class="hero-deco" aria-hidden="true">
+          <div class="hero-deco-circle hero-deco-circle-1"></div>
+          <div class="hero-deco-circle hero-deco-circle-2"></div>
+          <div class="hero-deco-circle hero-deco-circle-3"></div>
+        </div>
+
+        <div class="hero-shell">
+          <div class="hero-copy reveal is-visible">
+            <p class="eyebrow">Distribución peruana - desde la selva</p>
+            <h1>Corporación<br /><em>El Moshaco</em></h1>
+            <p class="hero-text">
+              Arroz, conservas, pastas, aceites y protección para el hogar.
+              Presentes en cuatro ciudades para abastecer bodegas, mercados y familias peruanas.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#productos">
+                <span>Ver portafolio</span>
+                <i aria-hidden="true"></i>
+              </a>
+              <a class="button button-secondary" href="#locales">Encontrar local</a>
+            </div>
+            <div class="hero-trust">
+              <div class="trust-item">
+                <strong>4</strong>
+                <span>ciudades</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true"></div>
+              <div class="trust-item">
+                <strong>2</strong>
+                <span>marcas propias</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true"></div>
+              <div class="trust-item">
+                <strong>7+</strong>
+                <span>líneas de producto</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-showcase reveal is-visible" aria-label="Productos destacados">
+            <div class="logo-medallion">
+              <img
+                src="./LOGO CORORACION EL MOSHACO.png"
+                alt="Logo Corporación El Moshaco"
+                width="142" height="142"
+              />
+            </div>
+            <div class="stage-card tilt-card">
+              <div class="stage-aura" aria-hidden="true"></div>
+              <img class="hero-product product-rice"
+                src="./ARROZ EL MOSHACO AMARILLO.png"
+                alt="Arroz El Moshaco 50 kg" />
+              <img class="hero-product product-spaghetti"
+                src="./FIDEOS CLARISSA.png"
+                alt="Spaghetti Clarissa 450 g" />
+              <img class="hero-product product-can"
+                src="./LECHE CLARISSA.png"
+                alt="Leche evaporada Clarissa 410 g" />
+              <div class="stage-label">
+                <span>Portafolio activo</span>
+                <strong>Alimentos, hogar y abarrotes</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- === TICKER === -->
+      <section class="ticker" aria-label="Líneas de producto">
+        <div class="ticker-track">
+          <span>Arroz El Moshaco</span>
+          <span>Leche evaporada Clarissa</span>
+          <span>Espirales antimosquitos</span>
+          <span>Spaghetti Clarissa</span>
+          <span>Aceite vegetal Clarissa</span>
+          <span>Duraznos en almíbar</span>
+          <span>Arroz El Moshaco</span>
+          <span>Leche evaporada Clarissa</span>
+          <span>Espirales antimosquitos</span>
+          <span>Spaghetti Clarissa</span>
+          <span>Aceite vegetal Clarissa</span>
+          <span>Duraznos en almíbar</span>
+        </div>
+      </section>
+
+      <!-- === BRANDS STRIP === -->
+      <section class="brands-section" aria-label="Marcas distribuidas">
+        <div class="section-shell">
+          <div class="brands-row reveal">
+            <p class="brands-label">Marcas distribuidas</p>
+            <div class="brands-logos">
+              <div class="brand-chip">
+                <img
+                  src="./LOGO CORORACION EL MOSHACO.png"
+                  alt="El Moshaco"
+                  width="32" height="32"
+                />
+                <span>El Moshaco</span>
+              </div>
+              <div class="brand-chip brand-chip-clarissa">
+                <span class="chip-text">Clarissa</span>
+                <span class="chip-sub">Alimentos y conservas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- === PRODUCTOS === -->
+      <section id="productos" class="section product-section">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div class="heading-left">
+              <p class="eyebrow">Catálogo esencial</p>
+              <h2>Una familia de productos para mover el día a día.</h2>
+            </div>
+            <p class="heading-right">
+              Alimentos de alta rotación, presentaciones familiares y productos para el hogar,
+              pensados para abastecer vitrinas, almacenes y mesas peruanas.
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card product-card-large reveal tilt-card" style="--i:0">
+              <div class="product-media">
+                <img
+                  src="./ARROZ EL MOSHACO AMARILLO.png"
+                  alt="Saco amarillo de arroz El Moshaco 50 kg"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Arroz</span>
+                <h3>El Moshaco 50 kg</h3>
+                <p>Arroz blanco grano largo en presentación mayorista. Producido en Tailandia, distribuido en el Perú.</p>
+              </div>
+            </article>
+
+            <article class="product-card reveal tilt-card" style="--i:1">
+              <div class="product-media">
+                <img
+                  src="./ARROZ EL MOSHACO BLANCO.png"
+                  alt="Saco blanco de arroz El Moshaco súper extra añejo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Arroz</span>
+                <h3>Súper extra añejo</h3>
+                <p>Grano largo elaborado, calidad PE2. Presentación institucional con identidad reconocible.</p>
+              </div>
+            </article>
+
+            <article class="product-card reveal tilt-card" style="--i:2">
+              <div class="product-media">
+                <img
+                  src="./ESPIRALES EL MOSHACO.png"
+                  alt="Espirales El Moshaco mosquito coils"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Hogar</span>
+                <h3>Espirales El Moshaco</h3>
+                <p>5 espirales dobles. Fragancia sándalo de madera con 8 horas de protección contra insectos voladores.</p>
+              </div>
+            </article>
+
+            <article class="product-card reveal tilt-card" style="--i:3">
+              <div class="product-media">
+                <img
+                  src="./LECHE CLARISSA.png"
+                  alt="Leche evaporada Clarissa 410 gramos"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Conservas</span>
+                <h3>Leche evaporada</h3>
+                <p>Clarissa 410 g - 100% leche de vaca para cocina y consumo familiar.</p>
+              </div>
+            </article>
+
+            <article class="product-card product-card-tall reveal tilt-card" style="--i:4">
+              <div class="product-media">
+                <img
+                  src="./FIDEOS CLARISSA.png"
+                  alt="Spaghetti Clarissa 450 gramos"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Pastas</span>
+                <h3>Spaghetti Clarissa</h3>
+                <p>450 g de calidad súper extra. Presencia llamativa en anaqueles para una venta efectiva.</p>
+              </div>
+            </article>
+
+            <article class="product-card reveal tilt-card" style="--i:5">
+              <div class="product-media">
+                <img
+                  src="./ACEITE CLARISSA.png"
+                  alt="Aceite vegetal Clarissa"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Aceites</span>
+                <h3>Aceite vegetal</h3>
+                <p>Clarissa - más sano, más natural. Sabor suave ideal para cocina familiar diaria.</p>
+              </div>
+            </article>
+
+            <article class="product-card reveal tilt-card" style="--i:6">
+              <div class="product-media">
+                <img
+                  src="./DURAZNOS CLARISSA.png"
+                  alt="Duraznos Clarissa mitades en almíbar"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-copy">
+                <span class="product-tag">Conservas</span>
+                <h3>Duraznos en almíbar</h3>
+                <p>Mitades Clarissa - 820 g neto, 470 g escurrido. Perfectos para postres y vitrinas.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- === HISTORIA / STATS === -->
+      <section id="calidad" class="section story-section">
+        <div class="section-shell story-grid">
+          <div class="story-copy reveal">
+            <p class="eyebrow">Marca con ruta comercial</p>
+            <h2>Del almacén al mostrador, con presencia fuerte.</h2>
+            <p>
+              El Moshaco trabaja una imagen reconocible en amarillo, negro y rojo para que cada
+              producto destaque en el punto de venta y sea fácil de identificar por el cliente final.
+            </p>
+            <ul class="story-points">
+              <li>Abastecimiento directo para bodegas y mayoristas</li>
+              <li>Portafolio de alta rotación y demanda constante</li>
+              <li>Marcas propias con identidad reconocible en la selva peruana</li>
+            </ul>
+          </div>
+
+          <div class="stat-board reveal">
+            <div class="stat-item">
+              <strong data-count="4">0</strong>
+              <span>ciudades atendidas</span>
+            </div>
+            <div class="stat-item">
+              <strong data-count="7">0</strong>
+              <span>líneas de producto</span>
+            </div>
+            <div class="stat-item">
+              <strong data-count="50">0</strong>
+              <span>kg - presentación arroz</span>
+            </div>
+            <div class="stat-item stat-item-accent">
+              <strong data-count="2">0</strong>
+              <span>marcas propias activas</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- === LOCALES === -->
+      <section id="locales" class="section locations-section">
+        <div class="section-shell">
+          <div class="locations-heading reveal">
+            <p class="eyebrow">Dónde encontrarnos</p>
+            <h2>Cuatro puntos para comprar y coordinar abastecimiento.</h2>
+          </div>
+
+          <div class="location-grid">
+            <article class="location-card reveal" style="--i:0">
+              <div class="location-num">01</div>
+              <h3>Pucallpa</h3>
+              <p>Jr. Sucre 332</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Jr%20Sucre%20332%20Pucallpa" target="_blank" rel="noreferrer noopener">
+                Abrir mapa
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M1 10L10 1M10 1H4M10 1v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </a>
+            </article>
+            <article class="location-card reveal" style="--i:1">
+              <div class="location-num">02</div>
+              <h3>Tarapoto</h3>
+              <p>Jiménez Pimentel 948</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Jimenez%20Pimentel%20948%20Tarapoto" target="_blank" rel="noreferrer noopener">
+                Abrir mapa
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M1 10L10 1M10 1H4M10 1v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </a>
+            </article>
+            <article class="location-card reveal" style="--i:2">
+              <div class="location-num">03</div>
+              <h3>Tingo María</h3>
+              <p>Av. Raimondi 321</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Avenida%20Raimondi%20321%20Tingo%20Maria" target="_blank" rel="noreferrer noopener">
+                Abrir mapa
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M1 10L10 1M10 1H4M10 1v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </a>
+            </article>
+            <article class="location-card reveal" style="--i:3">
+              <div class="location-num">04</div>
+              <h3>Huánuco</h3>
+              <p>Av. Inter Regional Km 3, Amarillis</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Av.%20Inter%20Regional%20Km%203%20Amarillis%20Huanuco" target="_blank" rel="noreferrer noopener">
+                Abrir mapa
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M1 10L10 1M10 1H4M10 1v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- === CTA === -->
+      <section id="contacto" class="cta-section">
+        <div class="cta-inner reveal">
+          <div class="cta-copy">
+            <p class="eyebrow">Pedidos y abastecimiento</p>
+            <h2>Visita tu sede más cercana y encuentra el portafolio El Moshaco.</h2>
+          </div>
+          <a class="button button-dark" href="#locales">
+            <span>Ver direcciones</span>
+            <i aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio" aria-label="Corporación El Moshaco">
+            <div class="brand-logo brand-logo-footer">
+              <img
+                src="./LOGO CORORACION EL MOSHACO.png"
+                alt=""
+                width="44" height="44"
+              />
+            </div>
+            <span>El Moshaco</span>
+          </a>
+          <p>Corporación El Moshaco - arroz, conservas, pastas, aceites y productos para el hogar distribuidos en el Perú.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Pie de página">
+          <div class="footer-nav-group">
+            <p class="nav-label">Portafolio</p>
+            <a href="#productos">Arroz El Moshaco</a>
+            <a href="#productos">Clarissa</a>
+            <a href="#productos">Espirales</a>
+          </div>
+          <div class="footer-nav-group">
+            <p class="nav-label">Empresa</p>
+            <a href="#calidad">Nosotros</a>
+            <a href="#locales">Sedes</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Corporación El Moshaco. Todos los derechos reservados.</p>
+        <p>Hecho en Perú �x!��x!�</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
